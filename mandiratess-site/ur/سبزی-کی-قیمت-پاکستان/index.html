@@ -35,6 +35,17 @@ a{color:var(--link);text-decoration:underline} a:hover{color:var(--green-deep)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 16px} .narrow{max-width:720px}
 header{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
 header .wrap{display:flex;align-items:center;gap:12px;min-height:56px;flex-wrap:wrap}
+.topnav{background:var(--surface);border-top:1px solid var(--line)}
+.topnav .wrap{display:flex;align-items:center;gap:2px;min-height:41px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.topnav .wrap::-webkit-scrollbar{display:none}
+.topnav a,.topnav summary{color:var(--ink-2);text-decoration:none;font-weight:700;font-size:.88rem;padding:8px 10px;border-radius:8px;white-space:nowrap}
+.topnav a:hover,.topnav summary:hover{color:var(--green);background:var(--green-soft)}
+.nav-drop{position:relative;flex:none}
+.nav-drop summary{list-style:none;cursor:pointer}
+.nav-drop summary::-webkit-details-marker{display:none}
+.nav-menu{display:none;position:absolute;top:calc(100% + 2px);left:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:6px;min-width:230px;z-index:60}
+.nav-menu a{display:block;padding:9px 12px}
+.nav-drop[open] .nav-menu,.nav-drop:hover .nav-menu{display:block}
 .brand{font-family:Archivo,Georgia,serif;font-size:22px;font-weight:800;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
 .brand span{color:var(--green)}
 .brand-sub{font-size:.78rem;color:var(--ink-2);white-space:nowrap}
@@ -191,9 +202,10 @@ ul,ol{padding-left:0;padding-right:22px}
 .search-box svg{left:auto;right:14px}
 .search-box input{padding:13px 44px 13px 16px}
 .hn-item .hn-arrow{margin-left:0;margin-right:auto}
+.nav-menu{left:auto;right:0}
 @media(max-width:639px){body{font-size:16px;line-height:1.9}h1{font-size:26px;line-height:2.0}.hero .price{font-size:28px}td,th{font-size:15px}}
 </style></head>
-<body><header><div class="wrap"><a class="brand" href="/ur/">Mandi<span>Rates</span></a><span class="brand-sub">پاکستان کے روز کے ریٹس</span><span class="topbar-spacer"></span><a class="lang-switch" href="/sabzi-price-pakistan/">English</a><a class="wa-btn" href="https://wa.me/923014612793" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.3.8-1.7 1.6-2.4 1.6-.6.1-1.4.2-4.6-1-3.9-1.6-6.4-5.5-6.6-5.8-.2-.3-1.6-2.1-1.6-4s.8-2.9 1.1-3.3c.3-.4.6-.5.8-.5h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg><span>WhatsApp</span></a></div></header>
+<body><header><div class="wrap"><a class="brand" href="/ur/">Mandi<span>Rates</span></a><span class="brand-sub">پاکستان کے روز کے ریٹس</span><span class="topbar-spacer"></span><a class="lang-switch" href="/sabzi-price-pakistan/">English</a><a class="wa-btn" href="https://wa.me/923014612793" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.3.8-1.7 1.6-2.4 1.6-.6.1-1.4.2-4.6-1-3.9-1.6-6.4-5.5-6.6-5.8-.2-.3-1.6-2.1-1.6-4s.8-2.9 1.1-3.3c.3-.4.6-.5.8-.5h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg><span>WhatsApp</span></a></div><nav class="topnav" aria-label="سائٹ کے حصے"><div class="wrap"><a href="/ur/گندم-کی-قیمت-پاکستان/">گندم</a><a href="/ur/آٹے-کی-قیمت-پاکستان/">آٹا</a><a href="/ur/چاول-کی-قیمت-پاکستان/">چاول</a><a href="/ur/چینی-کی-قیمت-پاکستان/">چینی</a><a href="/ur/کپاس-کی-قیمت-پاکستان/">کپاس</a><a href="/ur/ایل-پی-جی-گیس-کی-قیمت-پاکستان/">ایل پی جی</a><a href="/ur/پیٹرول-اور-ڈیزل-کی-قیمت-پاکستان/">ایندھن</a><a href="/ur/پاکستان-میں-سونے-کی-قیمت/">سونا</a><a href="/ur/خبریں/">خبریں</a><details class="nav-drop"><summary aria-haspopup="true">گائیڈز ▾</summary><div class="nav-menu"><a href="/ur/احساس-پروگرام-8171/">احساس 8171</a><a href="/ur/8070-مفت-آٹا-اسکیم/">8070 مفت آٹا</a><a href="/ur/احساس-راشن-پروگرام/">احساس راشن</a></div></details></div></nav></header>
 <main class="wrap"><p class="crumb">ہوم › سبزی › پاکستان میں سبزی کی قیمت</p><h1>پاکستان میں سبزی کی قیمت آج — آلو، پیاز، ٹماٹر اور لہسن</h1><p class="byline">جہانزیب نے جانچا، منڈی ریٹس · اس صفحے کا ہر اعداد اپنے ماخذ اور تاریخ کے ساتھ ہے۔</p>
 
 <div class="hero"><p class="sub">سبزی — PBS قومی اوسط (ہفتہ ختم 26 نومبر 2026)</p>
