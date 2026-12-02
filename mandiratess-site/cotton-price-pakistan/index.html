@@ -33,6 +33,17 @@ a{color:var(--link);text-decoration:underline} a:hover{color:var(--green-deep)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 16px} .narrow{max-width:720px}
 header{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
 header .wrap{display:flex;align-items:center;gap:12px;min-height:56px;flex-wrap:wrap}
+.topnav{background:var(--surface);border-top:1px solid var(--line)}
+.topnav .wrap{display:flex;align-items:center;gap:2px;min-height:41px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.topnav .wrap::-webkit-scrollbar{display:none}
+.topnav a,.topnav summary{color:var(--ink-2);text-decoration:none;font-weight:700;font-size:.88rem;padding:8px 10px;border-radius:8px;white-space:nowrap}
+.topnav a:hover,.topnav summary:hover{color:var(--green);background:var(--green-soft)}
+.nav-drop{position:relative;flex:none}
+.nav-drop summary{list-style:none;cursor:pointer}
+.nav-drop summary::-webkit-details-marker{display:none}
+.nav-menu{display:none;position:absolute;top:calc(100% + 2px);left:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:6px;min-width:230px;z-index:60}
+.nav-menu a{display:block;padding:9px 12px}
+.nav-drop[open] .nav-menu,.nav-drop:hover .nav-menu{display:block}
 .brand{font-family:Archivo,Georgia,serif;font-size:22px;font-weight:800;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
 .brand span{color:var(--green)}
 .brand-sub{font-size:.78rem;color:var(--ink-2);white-space:nowrap}
@@ -179,7 +190,7 @@ td.src-cell{font-size:.88rem}
 .bottom-nav svg{width:21px;height:21px}
 @media(max-width:720px){.bottom-nav{display:block}.wa-float{bottom:76px}footer{padding-bottom:96px}}
 </style></head>
-<body><header><div class="wrap"><a class="brand" href="/">Mandi<span>Rates</span></a><span class="brand-sub">Pakistan ke roz ke rates</span><span class="topbar-spacer"></span><a class="lang-switch" href="/ur/کپاس-کی-قیمت-پاکستان/">اردو</a><a class="wa-btn" href="https://wa.me/923014612793" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.3.8-1.7 1.6-2.4 1.6-.6.1-1.4.2-4.6-1-3.9-1.6-6.4-5.5-6.6-5.8-.2-.3-1.6-2.1-1.6-4s.8-2.9 1.1-3.3c.3-.4.6-.5.8-.5h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg><span>WhatsApp</span></a></div></header>
+<body><header><div class="wrap"><a class="brand" href="/">Mandi<span>Rates</span></a><span class="brand-sub">Pakistan ke roz ke rates</span><span class="topbar-spacer"></span><a class="lang-switch" href="/ur/کپاس-کی-قیمت-پاکستان/">اردو</a><a class="wa-btn" href="https://wa.me/923014612793" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.3.8-1.7 1.6-2.4 1.6-.6.1-1.4.2-4.6-1-3.9-1.6-6.4-5.5-6.6-5.8-.2-.3-1.6-2.1-1.6-4s.8-2.9 1.1-3.3c.3-.4.6-.5.8-.5h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg><span>WhatsApp</span></a></div><nav class="topnav" aria-label="Site sections"><div class="wrap"><a href="/wheat-price-pakistan/">Wheat</a><a href="/atta-price-pakistan/">Atta</a><a href="/rice-price-pakistan/">Rice</a><a href="/sugar-price-pakistan/">Sugar</a><a href="/cotton-price-pakistan/">Cotton</a><a href="/lpg-gas-price-pakistan/">LPG</a><a href="/petrol-diesel-price-pakistan/">Fuel</a><a href="/gold-rate-in-pakistan/">Gold</a><a href="/news/">News</a><details class="nav-drop"><summary aria-haspopup="true">Guides ▾</summary><div class="nav-menu"><a href="/ehsaas-program-8171/">Ehsaas 8171</a><a href="/8070-free-atta-scheme/">8070 Free Atta</a><a href="/ehsaas-rashan-program/">Ehsaas Rashan</a></div></details></div></nav></header>
 <main class="wrap"><p class="crumb">Home › Cotton › Cotton price in Pakistan</p><h1>Cotton price in Pakistan today</h1><p class="byline">Checked by Jahanzaib, MandiRates · Every figure on this page names its source and date.</p>
 
 <div class="hero"><p class="sub">COTTON — KCA SPOT RATE (1 DEC 2026)</p>
